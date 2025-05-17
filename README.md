@@ -62,6 +62,10 @@ python application.py
 
 [TensorFlow Documentation](https://www.tensorflow.org/)
 
+[Image Dataset From Directory](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image_dataset_from_directory)
+
 [CNN](https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-convolutional-neural-networks)
 
+[Classification Report](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html)
 
+[Confusion Matrix](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html)

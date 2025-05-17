@@ -102,7 +102,7 @@ Y_true = tf.argmax(true_categories, axis=1)
 cm = confusion_matrix(Y_true, predicted_categories)
 print(classification_report(Y_true, predicted_categories, target_names=class_name))
 plt.figure(figsize=(40, 40))
-sns.heatmap(cm, annot=True, annot_kws={"size": 10})
+sns.heatmap(cm, annot=True, annot_kws={"size": 20})
 
 plt.xlabel('Predicted Class', fontsize=20)
 plt.ylabel('Actual Class', fontsize=20)
